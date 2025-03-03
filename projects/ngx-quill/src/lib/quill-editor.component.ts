@@ -40,7 +40,7 @@ import {
   CustomOption,
   defaultModules,
   QuillModules,
-} from 'ap-ngx-quill/config'
+} from '@agorapulse/ngx-quill/config'
 
 import { getFormat } from './helpers'
 import { QuillService } from './quill.service'

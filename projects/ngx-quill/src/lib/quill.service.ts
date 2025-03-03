@@ -9,7 +9,7 @@ import {
   defaultModules,
   QUILL_CONFIG_TOKEN,
   QuillConfig,
-} from 'ap-ngx-quill/config'
+} from '@agorapulse/ngx-quill/config'
 
 @Injectable({
   providedIn: 'root',

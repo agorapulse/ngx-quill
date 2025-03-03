@@ -1,4 +1,4 @@
-import { QuillFormat } from 'ap-ngx-quill/config'
+import { QuillFormat } from '@agorapulse/ngx-quill/config'
 
 export const getFormat = (
   format?: QuillFormat,

@@ -14,8 +14,8 @@
     "useDefineForClassFields": false,
     "lib": ["es2018", "dom"],
     "paths": {
-      "ap-ngx-quill/config": ["projects/ngx-quill/config/src/public_api.ts"],
-      "ap-ngx-quill": ["projects/ngx-quill/src/public_api.ts"]
+      "@agorapulse/ngx-quill/config": ["projects/ngx-quill/config/src/public_api.ts"],
+      "@agorapulse/ngx-quill": ["projects/ngx-quill/src/public_api.ts"]
     }
   },
   "angularCompilerOptions": {

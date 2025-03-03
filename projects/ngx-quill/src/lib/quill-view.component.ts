@@ -23,7 +23,11 @@ import {
 import { Subscription } from 'rxjs'
 import { mergeMap } from 'rxjs/operators'
 
-import { CustomModule, CustomOption, QuillModules } from 'ap-ngx-quill/config'
+import {
+  CustomModule,
+  CustomOption,
+  QuillModules,
+} from '@agorapulse/ngx-quill/config'
 
 import { DomSanitizer } from '@angular/platform-browser'
 import { getFormat } from './helpers'

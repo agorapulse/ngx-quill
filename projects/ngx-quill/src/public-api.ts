@@ -4,7 +4,7 @@
 
 // Re-export everything from the secondary entry-point so we can be backwards-compatible
 // and don't introduce breaking changes for consumers.
-export * from 'ap-ngx-quill/config'
+export * from '@agorapulse/ngx-quill/config'
 
 export * from './lib/quill-editor.component'
 export * from './lib/quill-view-html.component'
