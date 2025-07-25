@@ -34,24 +34,23 @@ import { getFormat } from './helpers'
 import { QuillService } from './quill.service'
 
 @Component({
-  encapsulation: ViewEncapsulation.None,
-  selector: 'quill-view',
-  styles: [
-    `
+    encapsulation: ViewEncapsulation.None,
+    selector: 'quill-view',
+    styles: [
+        `
       .ql-container.ngx-quill-view {
         border: 0;
       }
     `,
-  ],
-  template: `
+    ],
+    template: `
     @if (preserve) {
     <pre quill-view-element></pre>
     } @else {
     <div quill-view-element></div>
     }
   `,
-  standalone: true,
-  imports: [CommonModule],
+    imports: [CommonModule]
 })
 export class QuillViewComponent
   implements AfterViewInit, OnChanges, OnDestroy, OnInit
