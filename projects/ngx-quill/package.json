@@ -1,6 +1,6 @@
 {
   "name": "@agorapulse/ngx-quill",
-  "version": "20.0.0",
+  "version": "21.0.0",
   "license": "MIT",
   "author": {
     "name": "Bengt Weiße"
@@ -31,7 +31,7 @@
   ],
   "sideEffects": false,
   "peerDependencies": {
-    "@angular/core": "^18.2.9",
+    "@angular/core": "^21.0.0",
     "quill": "^1.3.7",
     "rxjs": "^7.0.0"
   },
