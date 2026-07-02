@@ -154,9 +154,9 @@ export abstract class QuillEditorBase
   preserve = false
   toolbarPosition = 'top'
 
-  onModelChange: (modelValue?: any) => void
-  onModelTouched: () => void
-  onValidatorChanged: () => void
+  onModelChange!: (modelValue?: any) => void
+  onModelTouched!: () => void
+  onValidatorChanged!: () => void
 
   private subscription: Subscription | null = null
   private quillSubscription: Subscription | null = null
@@ -215,7 +215,7 @@ export abstract class QuillEditorBase
   valueSetter = (quillEditor: QuillType, value: any): any => {
     const format = getFormat(this.format, this.service.config.format)
     if (format === 'html') {
-      const sanitize = [true, false].includes(this.sanitize)
+      const sanitize = [true, false].includes(this.sanitize as boolean)
         ? this.sanitize
         : this.service.config.sanitize || false
       if (sanitize) {
@@ -376,7 +376,7 @@ export abstract class QuillEditorBase
             // https://github.com/quilljs/quill/issues/2186#issuecomment-803257538
             this.quillEditor
               .getModule('toolbar')
-              .container.addEventListener('mousedown', (e) =>
+              .container.addEventListener('mousedown', (e: Event) =>
                 e.preventDefault()
               )
           }

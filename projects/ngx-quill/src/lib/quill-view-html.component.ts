@@ -50,7 +50,7 @@ export class QuillViewHTMLComponent implements OnChanges {
     }
     if (changes.content) {
       const content = changes.content.currentValue
-      const sanitize = [true, false].includes(this.sanitize) ? this.sanitize : (this.service.config.sanitize || false)
+      const sanitize = [true, false].includes(this.sanitize as boolean) ? this.sanitize : (this.service.config.sanitize || false)
 
       this.innerHTML = sanitize ? content : this.sanitizer.bypassSecurityTrustHtml(content)
     }
