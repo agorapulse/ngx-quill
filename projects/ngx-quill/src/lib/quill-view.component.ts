@@ -92,7 +92,7 @@ export class QuillViewComponent
       quillEditor.setText(content)
     } else {
       if (format === 'html') {
-        const sanitize = [true, false].includes(this.sanitize)
+        const sanitize = [true, false].includes(this.sanitize as boolean)
           ? this.sanitize
           : this.service.config.sanitize || false
         if (sanitize) {

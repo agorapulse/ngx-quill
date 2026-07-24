@@ -35,7 +35,7 @@ export class QuillService {
       // through the `zone.js` task lifecycle. You can also access the native DOM API as follows `target[Zone.__symbol__('methodName')]`.
       this.document.addEventListener =
         // eslint-disable-next-line @typescript-eslint/dot-notation
-        this.document['__zone_symbol__addEventListener'] ||
+        (this.document as any)['__zone_symbol__addEventListener'] ||
         this.document.addEventListener
       const quillImport = await import(/* webpackChunkName: 'quill' */ 'quill')
       this.document.addEventListener = maybePatchedAddEventListener
